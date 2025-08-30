@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAR | Exposiciones | Castagnino</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barrio&family=Oswald:wght@200..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <!-- Link bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>
+            Museo de arte Rosarino
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="exposiciones.html">| Exposiciones</a></li>
+                <li><a href="programas.html">| Programas</a></li>
+                <li><a href="visitas.html">| Visitas</a></li>
+                <li><a href="educacion.html">| Educacion</a></li>
+            </ul>
+        </nav>
+        <!-- Formulario de búsqueda -->
+    <form class="header-search" action="/buscar" method="get">
+        <input type="text" name="q" placeholder="Buscar...">
+        <button type="submit">🔍</button>
+    </form>
+    </header>
+    <main class="expo">
+      <div class="texto1">
+        <p>
+            MAR
+            <br>
+            Del 23.08.25 al 01.03.26
+        </p>
+        <h6>Juan B. Castagnino, el coleccionista ejemplar</h6>
+        <p>Curadores: Pablo Montini y María de la Paz López Carvajal</p>
+        <p>Un conjunto de obras de la colección histórica del Museo Castagnino y del Museo Julio Marc, más piezas pertenecientes a colecciones privadas nunca antes expuesta.</p>
+</div>
+        <!--Carrusel-->
+<div id="carouselExampleDark" class="carousel carousel-dark slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="imagenes/expocastagnino/timthumb (6).jpeg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <p>Castagnino, Juan B. Sin título. Colección particular</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="imagenes/expocastagnino/timthumb.jpeg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <p>Foto de sala. Old masters</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/expocastagnino/timthumb (1).jpeg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <p>Guido, Alfredo. La Chola</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--Fin de carrusel-->
+
+<p>La historia del arte siempre ha soslayado la actuación de los intermediarios integrada a la producción, legitimación e institucionalización de las prácticas artísticas. Juan B. Castagnino (1884-1925) fue uno de estos agentes. A pesar de formar parte de una clase social nada interesada en el patrocinio cultural, se convirtió en el mayor gestor de la formación de un campo artístico para Rosario. Con sólo 23 años inició una colección de arte europeo antiguo que, con el correr de los años, llegó a constituirse en una de las más prestigiosas de la Argentina. Fue conformada mediante prácticas profesionales inéditas que lo destacaron como uno de los más especializados coleccionistas de Sudamérica. Desde la década de 1910 lideró la institucionalización del arte en la ciudad con la organización de un salón anual, la creación de la Comisión Municipal de Bellas Artes y la fundación de un museo. Siempre comprendió la necesidad de apoyar al arte argentino, transformándose en un mecenas con constantes adquisiciones y ayudas económicas para la promoción de los artistas locales. Tan consciente había sido del lugar que ocupaba en la escena artística que momentos antes de morir expresó a su familia el deseo de que continúe con su tarea.</p>
+<p>Esta exposición tiene como objetivo no sólo dar conocer parte de su colección y el profesionalismo de sus prácticas -que lo distinguen en la historia del coleccionismo argentino-, sino también busca rendirle tributo a 100 años de su muerte. Si Rosario se ha destacado en el ámbito nacional e internacional por sus artistas y sus museos se debe a figuras como la de Juan B. Castagnino, que han luchado por su desarrollo cultural.</p>
+    </main>
+    <footer>
+        <div class="footer1">
+         <div>
+            <h2 class="h2footer">La seguimos en las redes</h2>
+            <div class="div1">
+                <a href="https://www.instagram.com/museocastagnino/#"><img src="imagenes/ferreteria (6).png" class="incono" alt=""></a>
+                <a href="https://wa.me/+543413346397"><img src="imagenes/ferreteria (7).png" class="incono" alt=""></a>
+                <a href="https://www.youtube.com/@museocastagninorosario"><img src="imagenes/ferreteria (8).png" class="incono" alt=""></a>
+            </div>
+        </div>
+        <p class="pfooter">
+          MAR
+          <br>
+          Av. Pellegrini 2202
+          <br>
+          +54 341 334 6397 (Atención al público)
+          <br>
+          +54 341 335 9316 (Administración)
+        </p>
+        </div>
+        
+        <!--Imagenes de patrocinadores-->
+        <div class="imagenfooter">
+        <img src="imagenes/taco_web_logos_actualizados24_w4.jpg" alt="">
+        </div>
+    </footer>
+</body>
+</html>

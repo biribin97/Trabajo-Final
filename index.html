@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo de arte Rosarino | MAR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barrio&family=Oswald:wght@200..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+
+    <!-- Link bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>
+            Museo de arte Rosarino
+        </h1>
+        <nav>
+           <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="exposiciones.html">| Exposiciones</a></li>
+                <li><a href="programas.html">| Programas</a></li>
+                <li><a href="visitas.html">| Visitas</a></li>
+                <li><a href="educacion.html">| Educacion</a></li>
+            </ul>
+        </nav>
+        <!-- Formulario de búsqueda -->
+    <form class="header-search" action="/buscar" method="get">
+        <input type="text" name="q" placeholder="Buscar...">
+        <button type="submit">🔍</button>
+    </form>
+    </header>
+    <main>
+        <!--Carrusel-->
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imagenes/estadoharapito1.jpeg" class="d-block w-100" alt="Imagen 1">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Estado harapito</h5>
+        <p>Obras y archivos 1975-2025 Inauguró la nueva exposición de Claudia Del Río: Estado harapito.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/juanbcastagnino1.jpeg" class="d-block w-100" alt="Imagen 2">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Juan B. Castagnino</h5>
+        <p>El coleccionista ejemplar A 100 años de su fallecimiento el museo le rinde homenaje. Inaugura el sábado 23, 19 h.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/bienalsur1.jpeg" class="d-block w-100" alt="Imagen 3">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>BIENALSUR</h5>
+        <p>Inauguró Luces de mi ciudad con obras de Ivana Vollaro, Margarita Paksa y el Colectivo Fuga, con curaduría de Fernando Farina.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/catalogoberninfinito1.jpeg" class="d-block w-100" alt="Imagen 4">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Catálogo Berni Infinito</h5>
+        <p>Conseguí el catálogo en la tienda del museo de miércoles a viernes de 13 a 19 y fines de semana de 10 a 19 h.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/trayectorias1.jpeg" class="d-block w-100" alt="Imagen 5">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Trayectorias</h5>
+        <p>Nueva entrevista del ciclo a la destacada artista Graciela Carnevale.</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--Fin del carrusel-->
+
+<!--Inicio de slide card-->
+<div class="amstaff97">
+  <div class="col">
+    <div class="card h-100">
+      <img src="imagenes/castagninoslide.jpeg" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title"><strong>Juan B. Castagnino, el coleccionista ejemplar</strong></h5>
+        <p>Curadores: Pablo Montini y María de la Paz López Carvajal</p>
+        <p class="fecha">23.08.25</p>
+        <p class="tag">MAR</p>
+        <p class="card-text">Un conjunto de obras de la colección histórica del Museo Castagnino y del Museo Julio Marc, más piezas pertenecientes a colecciones privadas nunca antes expuesta. </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="imagenes/harapitoslide.jpeg" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title"><strong>Estado harapito</strong></h5>
+        <p class="fecha">Del 23.08.25 al 23.11.25</p>
+        <p class="tag">MAR</p>
+        <p class="card-text">Claudia Del Río. Obras y archivos 1975-2025. Curaduría: Santiago Villanueva.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="imagenes/bernislide.jpeg" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title"><strong>Antonio Berni. Narrativas urgentes</strong></h5>
+        <p class="fecha">Del 28.03.25 al 03.08.25</p>
+        <p class="tag">MAR</p>
+        <p class="card-text">Con curaduría de Cecilia Rabossi, y en el marco del Tricentenario de la ciudad, la exposición rinde homenaje al artista al cumplirse 120 años de su nacimiento. 
+Cierra el 3 de agosto.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="imagenes/lucesdemiciudadslide.jpeg" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title"><strong>Luces de mi ciudad</strong></h5>
+        <p class="fecha">Del 08.08.25 al 12.10.25</p>
+        <p class="tag">MAR</p>
+        <p class="card-text">El Museo Castagnino está BIENALSUR. Intervención de las artistas Margarita Paksa, Ivana Vollaro y el Colectivo Fuga. Curaduría: Fernando Farina.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!--Fin slide card-->
+
+<!--Inicio bloques de informacion-->
+<div class="informacion">
+<h6>Información y Noticias</h6>
+<div class="row">
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Cerró Berni infinito con récord de público visitante </h5>
+        <p class="card-text">Luego de cuatro meses en exposición cerró Berni infinito, una propuesta que celebró los 120 años del nacimiento del artista Antonio Berni.</p>
+        <a href="expoberni.html" class="btn btn-primary">ir a la expo</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Juan B. Castagnino</h5>
+        <p class="card-text">Abre sus puertas el MAR para la nueva exposición del coleccionista</p>
+        <a href="expocastagnino.html" class="btn btn-primary">ir a la expo</a>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<!--Fin bloques de informacion-->
+    </main>
+    <footer>
+        <div class="footer1">
+          <!--Video youtube-->
+          <div class="youtube1">
+        <iframe width="720" height="320" src="https://www.youtube.com/embed/RNZCTx5vdXY?si=XCjTTrZvEYoP-5jB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       </div>
+        <!--Fin Video youtube-->
+
+        <div>
+            <h2 class="h2footer">La seguimos en las redes</h2>
+            <div class="div1">
+                <a href="https://www.instagram.com/museocastagnino/#"><img src="imagenes/ferreteria (6).png" class="incono" alt=""></a>
+                <a href="https://wa.me/+543413346397"><img src="imagenes/ferreteria (7).png" class="incono" alt=""></a>
+                <a href="https://www.youtube.com/@museocastagninorosario"><img src="imagenes/ferreteria (8).png" class="incono" alt=""></a>
+            </div>
+        </div>
+        <p class="pfooter">
+          MAR
+          <br>
+          Av. Pellegrini 2202
+          <br>
+          +54 341 334 6397 (Atención al público)
+          <br>
+          +54 341 335 9316 (Administración)
+        </p>
+        </div>
+        
+        <!--Imagenes de patrocinadores-->
+        <div class="imagenfooter">
+        <img src="imagenes/taco_web_logos_actualizados24_w4.jpg" alt="">
+        </div>
+    </footer>
+</body>
+</html>
